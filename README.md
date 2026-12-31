@@ -1,4 +1,4 @@
-### Hi, I'm Altair (`@kalabayevaltair`)
+### Hi, I'm Kalabayev Altair or/или Калабаев Альтаир (`@kalabayevaltair`)
 
 FPV pilot and tinkerer from Kazakhstan focused on native C tooling for **DJI Goggles 3** (`tinkerglass`), embedded RF tools, and **Arch Linux**.
 
